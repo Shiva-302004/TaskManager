@@ -16,4 +16,9 @@ public class GlobalException {
     public ResponseEntity<String> categoryNotFound(){
         return new ResponseEntity<>("category not found", HttpStatus.NOT_FOUND);
     }
+
+    @ExceptionHandler(PriorityNotFoundException.class)
+    public ResponseEntity<String> priorityNotFound(){
+        return new ResponseEntity<>("category not found", HttpStatus.NOT_FOUND);
+    }
 }
