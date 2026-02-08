@@ -2,6 +2,9 @@ package com.gevernova.taskmanager.service;
 
 
 
+import com.gevernova.taskmanager.dto.CategoryRequest;
+import com.gevernova.taskmanager.dto.CategoryResponse;
+
 import java.util.List;
 
 /**
