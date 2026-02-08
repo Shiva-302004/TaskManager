@@ -11,4 +11,9 @@ public class GlobalException {
     public ResponseEntity<String> userNotFound(){
         return new ResponseEntity<>("user not found", HttpStatus.NOT_FOUND);
     }
+
+    @ExceptionHandler(CategoryNotFoundException.class)
+    public ResponseEntity<String> categoryNotFound(){
+        return new ResponseEntity<>("category not found", HttpStatus.NOT_FOUND);
+    }
 }

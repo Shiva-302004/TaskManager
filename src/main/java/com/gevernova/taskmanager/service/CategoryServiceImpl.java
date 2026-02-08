@@ -4,6 +4,7 @@ package com.gevernova.taskmanager.service;
 import com.gevernova.taskmanager.dto.CategoryRequest;
 import com.gevernova.taskmanager.dto.CategoryResponse;
 import com.gevernova.taskmanager.entity.Category;
+import com.gevernova.taskmanager.globalexception.CategoryNotFoundException;
 import com.gevernova.taskmanager.repository.CategoryRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
