@@ -3,6 +3,7 @@ package com.gevernova.taskmanager.service;
 import com.gevernova.taskmanager.dto.UserRequest;
 import com.gevernova.taskmanager.dto.UserResponse;
 import com.gevernova.taskmanager.entity.User;
+import com.gevernova.taskmanager.globalexception.UserNotFoundException;
 import com.gevernova.taskmanager.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
